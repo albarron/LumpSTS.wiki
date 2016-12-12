@@ -1,5 +1,3 @@
-# Multilingual NMT characteristics
-
 ## Size of the parallel corpus:
 
     $ wc -lw ar-en/*wpl
