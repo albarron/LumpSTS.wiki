@@ -1,5 +1,20 @@
-## Size of the parallel corpus:
+## Corpus pre-processing
 
+* Data is tokenised by the Annotator class  
+* Lowercased
+* Include <2target> tag for multilinguality
+
+
+## Size of the parallel corpus
+    $ wc -lw multiLingual.*
+       66.160.862  1.834.721.800 multiLingual.l2L2.L1
+       66.160.862  1.768.560.938 multiLingual.l.L2
+       66.160.862  1.884.899.548 multiLingual.w2L2.L1
+       66.160.862  1.818.738.686 multiLingual.w.L2
+      264.643.448  7.306.920.972 total
+      (The number of words and lemmas differ, should we worry?!)
+
+### Subcorpora
     $ wc -lw ar-en/*wpl
         9668007   208494262 ar-en/MultiUN.ar-en.clean.ar.wpl
         9668007   272120040 ar-en/MultiUN.ar-en.clean.en.wpl
@@ -13,6 +28,7 @@
           78074     4734224 ar-es/newsCommentary11.ar-es.ar.wpl
           78074     4681099 ar-es/newsCommentary11.ar-es.es.wpl
        20104332   533351809 total
+       (we need a part of this one, 4000 lines, for validation/test)
 
     $ wc -lw es-en/*wpl  --VERSION 1
         1845286    46843326 es-en/commoncrawl.es-en.en.wpl
@@ -38,10 +54,36 @@
         1845286    49522218 es-en/commoncrawl.es-en.es.wpl
        26562142   795808062 total
 
+## Validation set
+    $ wc -lw multiLingual.dev.*
+       7000  232666 multiLingual.dev.l2L2.L1
+       7000  225666 multiLingual.dev.l.L2
+       7000  241120 multiLingual.dev.w2L2.L1
+       7000  234120 multiLingual.dev.w.L2
 
-## Corpus pre-processing
-
-* Data is tokenised by the Annotator class  
-* Lowercased
-* Include <2target> tag for multilinguality
-
+### Subsets
+    $ wc -lw *
+       1000   56238 dev.ar2es.ar.l2es
+       1000   62574 dev.ar2es.ar.w2es
+       1000   59195 dev.ar2es.es.l
+       1000   59195 dev.ar2es.es.w
+       1000   55238 dev.es2ar.ar.l
+       1000   61574 dev.es2ar.ar.w
+       1000   60195 dev.es2ar.es.l2ar
+       1000   60195 dev.es2ar.es.w2ar
+       1000   18244 DTIRR-june-04.dev.ar.l
+       1000   19244 DTIRR-june-04.dev.ar.l2en
+       1000   20362 DTIRR-june-04.dev.ar.w
+       1000   21362 DTIRR-june-04.dev.ar.w2en
+       1000   26610 DTIRR-june-04.dev.en.l
+       1000   27610 DTIRR-june-04.dev.en.l2ar
+       1000   26610 DTIRR-june-04.dev.en.w
+       1000   27610 DTIRR-june-04.dev.en.w2ar
+       1500   31901 newstest2012.dev.tc.en.l
+       1500   33401 newstest2012.dev.tc.en.l2es
+       1500   31901 newstest2012.dev.tc.en.w
+       1500   33401 newstest2012.dev.tc.en.w2es
+       1500   34478 newstest2012.dev.tc.es.l
+       1500   35978 newstest2012.dev.tc.es.l2en
+       1500   34478 newstest2012.dev.tc.es.w
+       1500   35978 newstest2012.dev.tc.es.w2en
