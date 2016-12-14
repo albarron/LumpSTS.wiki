@@ -1,3 +1,16 @@
+## System
+
+Multilingual NMT based on Google's MNMT [1] and using Nematus software [2]. Some modifications have been done to Nematus in order to deal with huge corpora.
+
+### Configurations
+
+| System | Factor | Embeddings | Hidden units | Minibatch |
+| ------ | ------ | ---------- | ------------ |   ------  | 
+| W1     | word   | 512        | 1024         |       80  |
+| W2     | word   | 512        | 1024         |      200  |
+| L      | lemma  | 512        | 1024         |       80  |
+
+
 ## Corpus pre-processing
 
 * Data is tokenised by the Annotator class  
@@ -13,6 +26,8 @@
        66.160.862  1.818.738.686 multiLingual.w.L2
       264.643.448  7.306.920.972 total
       (The number of words and lemmas differ, should we worry?!)
+
+
 
 ### Subcorpora
     $ wc -lw ar-en/*wpl
@@ -87,3 +102,9 @@
        1500   35978 newstest2012.dev.tc.es.l2en
        1500   34478 newstest2012.dev.tc.es.w
        1500   35978 newstest2012.dev.tc.es.w2en
+
+### References
+
+*[1]* Johnson, M., Schuster, M., Le, Q. V., Krikun, M., Wu, Y., Chen, Z., Thorat, N., Viégas, F., Wattenberg, M., Corrado, G., Hughes, M., and Dean, J. (2016). Google’s Multilingual Neural Machine Translation  System: Enabling Zero-Shot Translation. ArXiv e-print CoRR/abs/1611.04558
+
+*[2]* Sennrich, Rico, Haddow, Barry, Birch, Alexandra (2016). Edinburgh Neural Machine Translation Systems for WMT 16, Proc. of the First Conference on Machine Translation (WMT16). Berlin, Germany
