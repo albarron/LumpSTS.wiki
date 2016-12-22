@@ -5,27 +5,70 @@ For training purposes, the organisers make available data from previous editions
 Only texts in English are included. 
 
 ## Training
-* pearson.pl            --          evaluation script
-* STS.input.MSRpar.txt  --          tab separated input file with ids and sentence pairs
-* STS.input.MSRvid.txt  --           "
-* STS.input.SMTeuroparl.txt --       "
-* STS.gs.MSRpar.txt --              tab separated gold standard
-* STS.gs.MSRvid.txt   --             "
-* STS.gs.SMTeuroparl.txt --          "
-* STS.output.MSRpar.txt --          tab separated sample output
+
+The relative path  is `semeval2017/task1/previous_years/sts2012/training `
+Files: 
+
+
+* pearson.pl; evaluation script
+
+Tab-separated input files with ids and sentence pairs
+* STS.input.MSRpar.txt            
+* STS.input.MSRvid.txt  
+* STS.input.SMTeuroparl.txt 
+
+Tab-separated gold standard
+* STS.gs.MSRpar.txt
+* STS.gs.MSRvid.txt
+* STS.gs.SMTeuroparl.txt
+
+Tab-separated sample output
+* STS.output.MSRpar.txt
 
 ## Test
-*  STS.input.MSRpar.txt            tab separated input file with sentence pairs
-*  STS.input.MSRvid.txt             "
-*  STS.input.SMTeuroparl.txt        "
-*  STS.input.surprise.OnWN.txt      "
-*  STS.input.surprise.SMTnews.txt   "
+The relative path  is `semeval2017/task1/previous_years/sts2012/test-gold`
+Files: 
 
-*  STS.gs.MSRpar.txt               tab separated gold standard file
-*  STS.gs.MSRvid.txt                "
-*  STS.gs.SMTeuroparl.txt           "
-*  STS.gs.surprise.OnWN.txt         "
-*  STS.gs.surprise.SMTnews.txt      "
+Tab-separated input files with sentence pairs
+*  STS.input.MSRpar.txt
+*  STS.input.MSRvid.txt
+*  STS.input.SMTeuroparl.txt
+*  STS.input.surprise.OnWN.txt
+*  STS.input.surprise.SMTnews.txt
 
-*  STS.gs.ALL.txt                  tab separated gold standard file (concatenation of the five above)
+Tab-separated gold standard files
+*  STS.gs.MSRpar.txt
+*  STS.gs.MSRvid.txt
+*  STS.gs.SMTeuroparl.txt
+*  STS.gs.surprise.OnWN.txt
+*  STS.gs.surprise.SMTnews.txt
 
+Tab-separated gold standard file (concatenation of the five above)
+*  STS.gs.ALL.txt                  
+
+# *SEM 2013 Shared Task: STS
+
+## Core task
+Only test partition is provided. The relative path is `semeval2017/task1/previous_years/sts2013/core_task/test-gs`
+
+Evaluation script for a single dataset, all datasets, and data integrity script
+*  correlation.pl                  
+*  correlation-all.pl              
+*  correct-output.pl
+
+Tab-separated sample input file with sentence pairs
+*  STS.input.headlines.txt         
+*  STS.input.OnWN.txt
+*  STS.input.FNWN.txt
+*  STS.input.SMT.txt              
+
+Due to licensing issues, SMT.input.txt is not available (in LDC).
+
+Tab-separated sample gold standard
+*  STS.gs.headlines.txt            
+*  STS.gs.OnWN.txt
+*  STS.gs.FNWN.txt
+*  STS.gs.SMT.txt
+
+Tab-separated sample output
+*  STS.output.headlines.txt        
