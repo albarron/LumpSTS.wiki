@@ -76,5 +76,55 @@ Tab-separated sample output
 # SemEval 2014 Task 10
 
 ## English
+The relative path is `semeval2017/task1/previous_years/sts2014/english/sts-en-test-gs-2014`
 
+Evaluation script
+* correlation-noconfidence.pl     
+
+Previous years (I moved it to folder `previous`)
+
+Train and test data for sts 2012; test for sts 2013
+*  sts2012-train.tgz
+*  sts2012-test.tgz
+*  sts2013-test.tgz
+
+All these folders include the gold labels for all the partitions.
+
+Gold standard files
+*  STS.gs.image.txt
+*  STS.gs.OnWN.txt
+*  STS.gs.tweet-news.txt
+*  STS.gs.deft-news.txt
+*  STS.gs.deft-forum.txt
+*  STS.gs.headlines.txt
+
+Tab separated input file with sentence pairs
+*  STS.input.image.txt             
+*  STS.input.OnWN.txt
+*  STS.input.tweet-news.txt
+*  STS.input.deft-news.txt
+*  STS.input.deft-forum.txt
+*  STS.input.headlines.txt
+
+Tab separated sample output file with sentence pairs
+
+* STS.output.headlines.en.txt     
 ## Spanish    
+
+Gold standard files
+* STS.gs.news.txt             
+* STS.gs.wikipedia.txt
+
+Test input file with tab-separated sentence pairs
+*  STS.input.news.txt
+*  STS.input.wikipedia.txt
+
+Tab-separated sample output file
+*  STS.output.wikipedia.txt
+
+# SemEval 2016 Task 1
+
+Here, where we have CL for the first time, the format changes completely. Folders are different, files are not only tab-separated pairs, and gold files don't have an entry for every line (apparently).
+
+`sts2015-en-post/data`
+It includes folders clean, filter, gs and raw. The latter seems to have the same format as in previous years; gs includes gold standards (the number of lines in these two files matches). 
