@@ -71,4 +71,10 @@ Tab-separated sample gold standard
 *  STS.gs.SMT.txt
 
 Tab-separated sample output
-*  STS.output.headlines.txt        
+*  STS.output.headlines.txt    
+
+# SemEval 2014 Task 10
+
+## English
+
+## Spanish    
