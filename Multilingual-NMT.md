@@ -7,15 +7,17 @@ Multilingual NMT based on Google's MNMT [1] and using Nematus software [2]. Some
 | System | Factor | Embeddings | Hidden units | Minibatch |
 | ------ | ------ | ---------- | ------------ |   ------  | 
 | W1     | word   | 512        | 1024         |       80  |
-| W2     | word   | 512        | 1024         |      200  |
+| W2*    | word   | 512        | 1024         |      200  |
 | L      | lemma  | 512        | 1024         |       80  |
 
+!* This size of minibatch cannot run in the GPU now
 
 ## Corpus pre-processing
 
 * Data is tokenised by the Annotator class  
 * Lowercased
 * Include <2target> tag for multilinguality
+* Keep only sentences shorter than 50 words
 
 
 ## Size of the parallel corpus
@@ -30,12 +32,14 @@ Multilingual NMT based on Google's MNMT [1] and using Nematus software [2]. Some
 
 
 ### Subcorpora
-    $ wc -lw ar-en/*wpl
+    $ wc -lw ar-en/*wpl   
         9668007   208494262 ar-en/MultiUN.ar-en.clean.ar.wpl
         9668007   272120040 ar-en/MultiUN.ar-en.clean.en.wpl
           83187     5031529 ar-en/newsCommentary11.ar-en.ar.wpl
           83187     4420062 ar-en/newsCommentary11.ar-en.en.wpl
-       19502388   490065893 total
+          90542     1235359 ar-en/IWSLT11.TALK.train.ar-en.ar.wpl
+          90542     1738918 ar-en/IWSLT11.TALK.train.ar-en.en.wpl
+       19683472   493040170 total
 
     $ wc -lw ar-es/*wpl
         9974092   210608030 ar-es/MultiUN.ar-es.clean.ar.wpl
