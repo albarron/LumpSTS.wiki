@@ -21,6 +21,12 @@ Multilingual NMT based on Google's MNMT [1] and using Nematus software [2]. Some
 
 
 ## Size of the parallel corpus
+    $ wc -lw multiLingual50.*
+       55.080.757  1.192.601.450 multiLingual50.l.L1
+       55.080.757  1.144.014.512 multiLingual50.l.L2
+       55.576.940  1.230.699.729 multiLingual50.w.L1
+       55.576.940  1.179.066.675 multiLingual50.w.L2
+
     $ wc -lw multiLingual.*
        66.160.862  1.834.721.800 multiLingual.l2L2.L1
        66.160.862  1.768.560.938 multiLingual.l.L2
@@ -74,6 +80,12 @@ Multilingual NMT based on Google's MNMT [1] and using Nematus software [2]. Some
        26562142   795808062 total
 
 ## Validation set
+    $ wc -lw multiLingual.dev.shuf50.?.??
+       5209  115473 multiLingual.dev.shuf50.l.L1
+       5209  110467 multiLingual.dev.shuf50.l.L2
+       5185  116045 multiLingual.dev.shuf50.w.L1
+       5185  111048 multiLingual.dev.shuf50.w.L2
+
     $ wc -lw multiLingual.dev.*
        7000  232666 multiLingual.dev.l2L2.L1
        7000  225666 multiLingual.dev.l.L2
