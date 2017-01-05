@@ -125,6 +125,15 @@ Test input file with tab-separated sentence pairs
 Tab-separated sample output file
 *  STS.output.wikipedia.txt
 
+## SemEval-2015 Task 2
+
+The training/dev files are those from 2014. 
+
+The test set includes the gold labels. It is in `sts2015/spanish`:
+* STS.input.newswire.txt, STS.gs.newswire.txt
+* STS.input.wikipedia.txt, STS.gs.wikipedia.txt    
+
+
 # English-Arabic
 
 TODO See SemEval 2016 
