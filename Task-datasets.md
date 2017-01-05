@@ -109,6 +109,26 @@ Tab separated sample output file with sentence pairs
 
 * STS.output.headlines.en.txt 
 
+## 2015 THIS IS PENDING; THERE IS A MESS IN THE DATA
+
+
+## 2016 
+
+Only test provided. 
+
+Gold files:
+* STS2016.gs.answer-answer.txt     
+* STS2016.gs.headlines.txt         
+* STS2016.gs.plagiarism.txt
+* STS2016.gs.postediting.txt
+* STS2016.gs.question-question.txt
+
+Text files:
+* STS2016.input.answer-answer.txt     
+* STS2016.input.headlines.txt         
+* STS2016.input.plagiarism.txt
+* STS2016.input.postediting.txt
+* STS2016.input.question-question.txt
 
 # Spanish
 
