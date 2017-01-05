@@ -1,14 +1,15 @@
 For training purposes, the organisers make available data from previous editions of the task. Here we include an overview.
 
-# SemEval 2012 Task 6
+# Arabic
 
-Only texts in English are included. 
+# English
 
-## Training
+## SemEval 2012 Task 6
+
+### Training
 
 The relative path  is `semeval2017/task1/previous_years/sts2012/training `
 Files: 
-
 
 * pearson.pl; evaluation script
 
@@ -25,7 +26,7 @@ Tab-separated gold standard
 Tab-separated sample output
 * STS.output.MSRpar.txt
 
-## Test
+### Test
 The relative path  is `semeval2017/task1/previous_years/sts2012/test-gold`
 Files: 
 
@@ -44,11 +45,10 @@ Tab-separated gold standard files
 *  STS.gs.surprise.SMTnews.txt
 
 Tab-separated gold standard file (concatenation of the five above)
-*  STS.gs.ALL.txt                  
+*  STS.gs.ALL.txt
 
-# *SEM 2013 Shared Task: STS
+## *SEM 2013 Shared Task: STS. Core task
 
-## Core task
 Only test partition is provided. The relative path is `semeval2017/task1/previous_years/sts2013/core_task/test-gs`
 
 Evaluation script for a single dataset, all datasets, and data integrity script
@@ -73,9 +73,8 @@ Tab-separated sample gold standard
 Tab-separated sample output
 *  STS.output.headlines.txt    
 
-# SemEval 2014 Task 10
+## SemEval 2014 Task 10
 
-## English
 The relative path is `semeval2017/task1/previous_years/sts2014/english/sts-en-test-gs-2014`
 
 Evaluation script
@@ -108,9 +107,12 @@ Tab separated input file with sentence pairs
 
 Tab separated sample output file with sentence pairs
 
-* STS.output.headlines.en.txt     
+* STS.output.headlines.en.txt 
 
-## Spanish    
+
+# Spanish
+
+## SemEval 2014 Task 10
 
 Gold standard files
 * STS.gs.news.txt             
@@ -122,6 +124,14 @@ Test input file with tab-separated sentence pairs
 
 Tab-separated sample output file
 *  STS.output.wikipedia.txt
+
+# English-Arabic
+
+TODO See SemEval 2016 
+
+# English-Spanish
+
+TODO See SemEval 2016 
 
 # SemEval 2016 Task 1
 
