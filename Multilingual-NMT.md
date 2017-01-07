@@ -81,35 +81,35 @@ Multilingual NMT based on Google's MNMT [1] and using Nematus software [2]. Some
 
 ## Validation set
     $ wc -lw multiLingual.dev.shuf50.?.??
-       5209  115473 multiLingual.dev.shuf50.l.L1
-       5209  110467 multiLingual.dev.shuf50.l.L2
-       5185  116045 multiLingual.dev.shuf50.w.L1
-       5185  111048 multiLingual.dev.shuf50.w.L2
+       5033   108995 multiLingual50shuf.dev.l.L1
+       5033   104302 multiLingual50shuf.dev.l.L2
+       5023   108844 multiLingual50shuf.dev.w.L1
+       5023   104107 multiLingual50shuf.dev.w.L2
 
-    $ wc -lw multiLingual.dev.*
-       7000  232666 multiLingual.dev.l2L2.L1
-       7000  225666 multiLingual.dev.l.L2
-       7000  241120 multiLingual.dev.w2L2.L1
-       7000  234120 multiLingual.dev.w.L2
+    $ wc -lw corpus.val.*
+       7000   246042 corpus.val.l.L1
+       7000   239042 corpus.val.l.L2
+       7000   246505 corpus.val.w.L1
+       7000   239505 corpus.val.w.L2
 
 ### Subsets
     $ wc -lw *
-       1000   56238 dev.ar2es.ar.l2es
-       1000   62574 dev.ar2es.ar.w2es
-       1000   59195 dev.ar2es.es.l
-       1000   59195 dev.ar2es.es.w
-       1000   55238 dev.es2ar.ar.l
-       1000   61574 dev.es2ar.ar.w
-       1000   60195 dev.es2ar.es.l2ar
-       1000   60195 dev.es2ar.es.w2ar
-       1000   18244 DTIRR-june-04.dev.ar.l
-       1000   19244 DTIRR-june-04.dev.ar.l2en
-       1000   20362 DTIRR-june-04.dev.ar.w
-       1000   21362 DTIRR-june-04.dev.ar.w2en
-       1000   26610 DTIRR-june-04.dev.en.l
-       1000   27610 DTIRR-june-04.dev.en.l2ar
-       1000   26610 DTIRR-june-04.dev.en.w
-       1000   27610 DTIRR-june-04.dev.en.w2ar
+       1000   69415 corpus.dev.ar2es.ar.l
+       1000   69583 corpus.dev.ar2es.ar.w
+       1000   59195 corpus.dev.ar2es.es.l
+       1000   59195 corpus.dev.ar2es.es.w
+       1000   68415 corpus.dev.es2ar.ar.l
+       1000   68583 corpus.dev.es2ar.ar.w
+       1000   60195 corpus.dev.es2ar.es.l
+       1000   60195 corpus.dev.es2ar.es.w
+       1000   21717 DTIRR-july-14.dev.ar2en.ar.l
+       1000   22012 DTIRR-july-14.dev.ar2en.ar.w
+       1000   24336 DTIRR-july-14.dev.ar2en.en.l
+       1000   24336 DTIRR-july-14.dev.ar2en.en.w
+       1000   20717 DTIRR-july-14.dev.en2ar.ar.l
+       1000   21012 DTIRR-july-14.dev.en2ar.ar.w
+       1000   25336 DTIRR-july-14.dev.en2ar.en.l
+       1000   25336 DTIRR-july-14.dev.en2ar.en.w
        1500   31901 newstest2012.dev.tc.en.l
        1500   33401 newstest2012.dev.tc.en.l2es
        1500   31901 newstest2012.dev.tc.en.w
