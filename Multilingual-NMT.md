@@ -14,25 +14,25 @@ Multilingual NMT based on Google's MNMT [1] and using Nematus software [2]. Some
 
 ## Corpus pre-processing
 
-* Data is tokenised by the Annotator class  
+* Data is tokenised and lemmatised by the Annotator class  
 * Lowercased
 * Include <2target> tag for multilinguality
 * Keep only sentences shorter than 50 words
+* Preshuffle
 
 
 ## Size of the parallel corpus
     $ wc -lw multiLingual50.*
-       55.080.757  1.192.601.450 multiLingual50.l.L1
-       55.080.757  1.144.014.512 multiLingual50.l.L2
-       55.576.940  1.230.699.729 multiLingual50.w.L1
-       55.576.940  1.179.066.675 multiLingual50.w.L2
+       55.390151  1.268.675.322 multiLingual50shuf.l.L1
+       55.390151  1.216.407.746 multiLingual50shuf.l.L2
+       55.386722  1.268.987.143 multiLingual50shuf.w.L1
+       55.386722  1.216.716.745 multiLingual50shuf.w.L2
 
     $ wc -lw multiLingual.*
-       66.160.862  1.834.721.800 multiLingual.l2L2.L1
-       66.160.862  1.768.560.938 multiLingual.l.L2
-       66.160.862  1.884.899.548 multiLingual.w2L2.L1
-       66.160.862  1.818.738.686 multiLingual.w.L2
-      264.643.448  7.306.920.972 total
+       66.341.946  1.958.753.999 multiLingual.l.L1
+       66.341.946  1.892.412.053 multiLingual.l.L2
+       66.341.946  1.959.439.569 multiLingual.w.L1
+       66.341.946  1.893.097.623 multiLingual.w.L2
       (The number of words and lemmas differ, should we worry?!)
 
 
@@ -46,6 +46,7 @@ Multilingual NMT based on Google's MNMT [1] and using Nematus software [2]. Some
           90542     1235359 ar-en/IWSLT11.TALK.train.ar-en.ar.wpl
           90542     1738918 ar-en/IWSLT11.TALK.train.ar-en.en.wpl
        19683472   493040170 total
+     (TODO actualise Arabic numbers)
 
     $ wc -lw ar-es/*wpl
         9974092   210608030 ar-es/MultiUN.ar-es.clean.ar.wpl
@@ -53,7 +54,8 @@ Multilingual NMT based on Google's MNMT [1] and using Nematus software [2]. Some
           78074     4734224 ar-es/newsCommentary11.ar-es.ar.wpl
           78074     4681099 ar-es/newsCommentary11.ar-es.es.wpl
        20104332   533351809 total
-       (we need a part of this one, 4000 lines, for validation/test)
+       (we use a part of NC, 4000 lines, for validation/test)
+       (TODO actualise Arabic numbers)
 
     $ wc -lw es-en/*wpl  --VERSION 1
         1845286    46843326 es-en/commoncrawl.es-en.en.wpl
