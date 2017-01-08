@@ -1,5 +1,7 @@
 For training purposes, the organisers make available data from previous editions of the task. Here we include an overview.
 
+One can use class `cat.lump.sts2017.dataset.DatasetGenerator` in order to combine the different datasets for a given language (pair). The interactive script allows for selecting the different datasets as well as the number of folds it should generate.
+
 # Arabic
 
 Only training for 2017 is available:
