@@ -2,6 +2,12 @@ For training purposes, the organisers make available data from previous editions
 
 # Arabic
 
+Only training for 2017 is available:
+
+* MSRpar
+* MSRvid 
+* SMTeuroparl
+
 # English
 
 ## SemEval 2012 Task 6
