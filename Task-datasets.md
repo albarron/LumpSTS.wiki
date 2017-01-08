@@ -162,9 +162,26 @@ The test set includes the gold labels. It is in `sts2015/spanish`:
 
 # English-Arabic
 
-TODO See SemEval 2016 
+Only training data is available from the 2017 edition:
+
+* MSRpar
+* MSRvid
+* SMTeuroparl
 
 # English-Spanish
+
+Both 2016 and 2017 include data:
+
+ 2017
+ * STS.input.en-es.train.txt
+ 
+ 2016
+ * STS.input.multi.txt
+ * STS.input.multisource.txt
+ * STS.input.news.txt
+
+Nevertheless, not gold annotation exists for multi. 
+
 
 TODO See SemEval 2016 
 
