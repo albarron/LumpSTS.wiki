@@ -17,6 +17,29 @@ At this moment a special treatment introduces too much noise.
 
 ## Corpora 
 
+**Arabic**
+
+    wc -l *.ar.wpl
+
+       90.542 ar-en/IWSLT11.TALK.train.ar-en.ar.wpl
+       90.544 ar-en/IWSLT11.TALK.train.ar-en.ar.wplb
+    9.668.007 ar-en/MultiUN.ar-en.clean.ar.wplb
+    2.784.559 ar-en/MultiUN.ar-en.clean.ar.wpl.bz2
+       83.187 ar-en/newsCommentary11.ar-en.ar.wpl
+       83.187 ar-en/newsCommentary11.ar-en.ar.wplb
+    9.974.092 ar-es/MultiUN.ar-es.clean.ar.wplb
+    2.804.111 ar-es/MultiUN.ar-es.clean.ar.wpl.bz2
+       78.074 ar-es/newsCommentary11.ar-es.ar.wpl
+       78.074 ar-es/newsCommentary11.ar-es.ar.wplb
+    25.734.377 total
+
+    26.281.163 gigawordRaw.txt.wpl
+    26.281.573 gigawordRaw.txt.wplb
+
+     3.745.867 WP.ar.wpl
+     3.745.867 WP.ar.wplb
+
+
 ## ID extraction
 
 For a given lemma with a given PoS, we select the BabelNet ID as the first ID according to its sorting:
@@ -27,12 +50,23 @@ For a given lemma with a given PoS, we select the BabelNet ID as the first ID ac
 
 **Ar**: For punctuation and some numbers non-splitted from text 
 
-16:33:42.900 [main] WARN  DataProcessor - Factor 3 coundn't be found for token ‪'‬
-
-16:33:42.900 [main] WARN  DataProcessor - Factor 2 coundn't be found for token ‪'‬
-
-16:33:42.900 [main] WARN  DataProcessor - Factor 1 coundn't be found for token ‪'‬
+    16:33:42.900 [main] WARN  DataProcessor - Factor 3 coundn't be found for token ‪'‬
+    16:33:42.900 [main] WARN  DataProcessor - Factor 2 coundn't be found for token ‪'‬
+    16:33:42.900 [main] WARN  DataProcessor - Factor 1 coundn't be found for token ‪'‬
 
 
 **En**: _n't_ is used as negation particle, but the tokeniser is tokenising it as _don 't_ -> _'t_ is always negation?
 
+
+**Ar**:
+Some lines are splitted. Only in these cases of gigaWord
+ 
+    node318:~/semeval/data/generic/ar/part3> wc -l *b
+
+    100072 x00003b
+    100120 x00004b
+    100114 x00005b
+    100096 x00006b
+    100006 x00007b
+    100000 x00008b
+    100000 x00009b
