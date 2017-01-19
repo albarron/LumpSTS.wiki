@@ -24,14 +24,11 @@ At this moment a special treatment introduces too much noise.
        90.542 ar-en/IWSLT11.TALK.train.ar-en.ar.wpl
        90.544 ar-en/IWSLT11.TALK.train.ar-en.ar.wplb
     9.668.007 ar-en/MultiUN.ar-en.clean.ar.wplb
-    2.784.559 ar-en/MultiUN.ar-en.clean.ar.wpl.bz2
+    9.974.092 ar-es/MultiUN.ar-es.clean.ar.wplb
        83.187 ar-en/newsCommentary11.ar-en.ar.wpl
        83.187 ar-en/newsCommentary11.ar-en.ar.wplb
-    9.974.092 ar-es/MultiUN.ar-es.clean.ar.wplb
-    2.804.111 ar-es/MultiUN.ar-es.clean.ar.wpl.bz2
        78.074 ar-es/newsCommentary11.ar-es.ar.wpl
        78.074 ar-es/newsCommentary11.ar-es.ar.wplb
-    25.734.377 total
 
     26.281.163 gigawordRaw.txt.wpl
     26.281.573 gigawordRaw.txt.wplb
