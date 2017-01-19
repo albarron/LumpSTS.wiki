@@ -1,6 +1,11 @@
 ## System
 
-Multilingual NMT based on Google's MNMT [1] and using Nematus software [2]. Some modifications have been done to Nematus in order to deal with huge corpora.
+Multilingual NMT based on Google's MNMT [1] and using Nematus software [2]. Some modifications have been done to Nematus in order to deal with huge corpora and extract the context vectors from the encoder.
+
+* Languages for engine 1: {Ar, En, Es} -- {Ar, En, Es}
+
+* Languages for engine 2: {Ar, Bn, En, Es} -- {Ar, En, Es}
+
 
 ### Configurations
 
@@ -15,13 +20,14 @@ Multilingual NMT based on Google's MNMT [1] and using Nematus software [2]. Some
 ## Corpus pre-processing
 
 * Data is tokenised and lemmatised by the Annotator class  
+* For engine 2, babelNet senses are extracted with the DataIDAnnotator class
 * Lowercased
 * Include <2target> tag for multilinguality
 * Keep only sentences shorter than 50 words
 * Preshuffle
 
 
-## Size of the parallel corpus
+## Size of the parallel corpus of engine 1
     $ wc -lw multiLingual50.*
        55.390151  1.268.675.322 multiLingual50shuf.l.L1
        55.390151  1.216.407.746 multiLingual50shuf.l.L2
@@ -35,6 +41,7 @@ Multilingual NMT based on Google's MNMT [1] and using Nematus software [2]. Some
        66.341.946  1.893.097.623 multiLingual.w.L2
       (The number of words and lemmas differ, should we worry?!)
 
+## Size of the parallel corpus of engine 2
 
 
 ### Subcorpora
@@ -120,6 +127,13 @@ Multilingual NMT based on Google's MNMT [1] and using Nematus software [2]. Some
        1500   35978 newstest2012.dev.tc.es.l2en
        1500   34478 newstest2012.dev.tc.es.w
        1500   35978 newstest2012.dev.tc.es.w2en
+
+       tail -1500 gigawordRaw.txt.b > GWwbn.dev.b
+       tail -1500 gigawordRaw.txt.w > GWwbn.dev.ar
+       1500   47961 GWwbn.dev.ar
+       1500   28789 GWwbn.dev.b
+
+
 
 ### References
 
