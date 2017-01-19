@@ -118,7 +118,19 @@ Tab separated sample output file with sentence pairs
 * STS.output.headlines.en.txt 
 
 ## 2015 THIS IS PENDING; THERE IS A MESS IN THE DATA
+Gold standard files
+* STS.gs.answers-forums.txt
+* STS.gs.answers-students.txt
+* STS.gs.belief.txt
+* STS.gs.headlines.txt
+* STS.gs.images.txt
 
+Tab separated input file with sentence pairs
+* STS.input.answers-forums.txt
+* STS.input.answers-students.txt
+* STS.input.belief.txt
+* STS.input.headlines.txt
+* STS.input.images.txt
 
 ## 2016 
 
@@ -146,6 +158,8 @@ Gold standard files
 * STS.gs.news.txt             
 * STS.gs.wikipedia.txt
 
+**We remap the [0,4] range to [0,5]**
+
 Test input file with tab-separated sentence pairs
 *  STS.input.news.txt
 *  STS.input.wikipedia.txt
@@ -161,6 +175,7 @@ The test set includes the gold labels. It is in `sts2015/spanish`:
 * STS.input.newswire.txt, STS.gs.newswire.txt
 * STS.input.wikipedia.txt, STS.gs.wikipedia.txt    
 
+**We remap the [0,4] range to [0,5]**
 
 # English-Arabic
 
