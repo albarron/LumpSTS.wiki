@@ -16,9 +16,10 @@ We explicitly mark negation particles with a tag NEG.
 At this moment a special treatment introduces too much noise.
 
 ## Corpora 
+
     $ wc -lw corpusAll.ar.*
-       49.921.344   937.280.851 corpusAll.ar.b
-       49.921.344   253.441.395 corpusAll.ar.w
+       49.921.344    937.280.851 corpusAll.ar.b
+       49.921.344  1.692.182.466 corpusAll.ar.w
 
 ### Subcorpora 
 
