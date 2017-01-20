@@ -15,7 +15,7 @@ We explicitly mark negation particles with a tag NEG.
 **Named Entities**.
 At this moment a special treatment introduces too much noise.
 
-## Corpora 
+## Corpora Statistics
 
     $ wc -lw corpusAll.ar.*
        49.921.344    937.280.851 corpusAll.ar.b
@@ -48,6 +48,25 @@ At this moment a special treatment introduces too much noise.
 For a given lemma with a given PoS, we select the BabelNet ID as the first ID according to its sorting:
 
 "(1) puts WordNet synsets first; (2) sorts WordNet synsets based on the sense number of a specific input word; (3) sorts Wikipedia synsets lexicographically based on their main sense"
+
+## Word Embeddings
+
+#### All
+
+#### Arabic
+
+BabelNet IDs
+
+    Vocab size: 50887
+    Words in train file: 987237785
+
+Tokens
+
+#### English
+
+#### Spanish
+
+
 
 ## Detected problems in current experiments:
 
