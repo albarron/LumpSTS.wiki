@@ -50,7 +50,8 @@ Multilingual NMT based on Google's MNMT [1] and using Nematus software [2]. Some
        67.758.119  1.464.831.581 multiInterLingua50shuf.w.L2
 
 
-### Subcorpora
+### Subcorpora Engine 1
+
     $ wc -lw ar-en/*wpl   
         9668007   208494262 ar-en/MultiUN.ar-en.clean.ar.wpl
         9668007   272120040 ar-en/MultiUN.ar-en.clean.en.wpl
@@ -93,6 +94,17 @@ Multilingual NMT based on Google's MNMT [1] and using Nematus software [2]. Some
         1845286    46843326 es-en/commoncrawl.es-en.en.wpl
         1845286    49522218 es-en/commoncrawl.es-en.es.wpl
        26562142   795808062 total
+
+#### Additionaly, for Engine 2
+
+    $ wc -lw WP* MultiUN.ar-en.clean.ar.* 
+        3.745.867    41.295.224 WP.ar.b
+        3.745.867    76.051.855 WP.ar.l
+        3.745.867    76.051.855 WP.ar.w
+        9.668.007   133.663.519 MultiUN.ar-en.clean.ar.b
+        9.668.007   243.391.815 MultiUN.ar-en.clean.ar.l
+        9.668.007   243.391.815 MultiUN.ar-en.clean.ar.w.
+
 
 ## Validation set
 
@@ -153,7 +165,9 @@ Multilingual NMT based on Google's MNMT [1] and using Nematus software [2]. Some
        1500   28789 GWwbn.dev.b
        1500   47961 GWwbn.dev.l
 
+### Questions
 
+* We are using BPE. What happens with the segmentation on BabelNet Ids?
 
 ### References
 
