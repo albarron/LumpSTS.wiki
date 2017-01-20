@@ -43,6 +43,12 @@ Multilingual NMT based on Google's MNMT [1] and using Nematus software [2]. Some
 
 ## Size of the parallel corpus of engine 2
 
+    $ wc -lw multiInterLingua50shuf.*
+       67.761.548  1.417.951.829 multiInterLingua50shuf.l.L1
+       67.761.548  1.464.522.584 multiInterLingua50shuf.l.L2
+       67.758.119  1.418.263.650 multiInterLingua50shuf.w.L1
+       67.758.119  1.464.831.581 multiInterLingua50shuf.w.L2
+
 
 ### Subcorpora
     $ wc -lw ar-en/*wpl   
@@ -89,6 +95,9 @@ Multilingual NMT based on Google's MNMT [1] and using Nematus software [2]. Some
        26562142   795808062 total
 
 ## Validation set
+
+**Engine 1**
+
     $ wc -lw multiLingual.dev.shuf50.?.??
        5033   108995 multiLingual50shuf.dev.l.L1
        5033   104302 multiLingual50shuf.dev.l.L2
@@ -100,6 +109,15 @@ Multilingual NMT based on Google's MNMT [1] and using Nematus software [2]. Some
        7000   239042 corpus.val.l.L2
        7000   246505 corpus.val.w.L1
        7000   239505 corpus.val.w.L2
+
+**Engine 2**
+
+    $ wc -lw multiInterLingua50shuf.dev.?.L?
+       6360  145305 multiInterLingua50shuf.dev.l.L1
+       6360  126351 multiInterLingua50shuf.dev.l.L2
+       6350  130893 multiInterLingua50shuf.dev.w.L1
+       6350  140417 multiInterLingua50shuf.dev.w.L2
+
 
 ### Subsets
     $ wc -lw *
@@ -129,9 +147,11 @@ Multilingual NMT based on Google's MNMT [1] and using Nematus software [2]. Some
        1500   35978 newstest2012.dev.tc.es.w2en
 
        tail -1500 gigawordRaw.txt.b > GWwbn.dev.b
+       tail -1500 gigawordRaw.txt.l > GWwbn.dev.l
        tail -1500 gigawordRaw.txt.w > GWwbn.dev.ar
        1500   47961 GWwbn.dev.ar
        1500   28789 GWwbn.dev.b
+       1500   47961 GWwbn.dev.l
 
 
 
