@@ -57,10 +57,12 @@ For a given lemma with a given PoS, we select the BabelNet ID as the first ID ac
 
 BabelNet IDs
 
-    Vocab size: 50887
-    Words in train file: 987237785
+    Vocab size: 50.887
+    Words in train file: 987.237.785
 
 Tokens
+    Vocab size: 1.409.853
+    Words in train file: 1.735.766.701
 
 #### English
 
