@@ -9,13 +9,17 @@ Multilingual NMT based on Google's MNMT [1] and using Nematus software [2]. Some
 
 ### Configurations
 
-| System | Factor | Embeddings | Hidden units | Minibatch |
-| ------ | ------ | ---------- | ------------ |   ------  | 
-| W1     | word   | 512        | 1024         |       80  |
-| W2*    | word   | 512        | 1024         |      200  |
-| L      | lemma  | 512        | 1024         |       80  |
+| System | Factor | Embeddings | Hidden units | Minibatch | VocE1  | VocE2  | BPE (+) |
+| ------ | ------ | ---------- | ------------ |   ------  | -----  | -----  | ------  |
+| W1     | word   | 512        | 1024         |       80  |  60K   |  70K   |  2K     |
+| W2*    | word   | 512        | 1024         |      200  |  60K   |  70K   | 2K     |
+| L      | lemma  | 512        | 1024         |       80  |  60K   |  70K   | 2K     |
 
 !* This size of minibatch cannot run in the GPU now
+
+* Learning rate 0.0001
+* Adadelta optimisation
+* No drop-out
 
 ## Corpus pre-processing
 
@@ -50,7 +54,7 @@ Multilingual NMT based on Google's MNMT [1] and using Nematus software [2]. Some
        67.758.119  1.464.831.581 multiInterLingua50shuf.w.L2
 
 
-### Subcorpora Engine 1
+## Subcorpora Engine 1
 
     $ wc -lw ar-en/*wpl   
         9668007   208494262 ar-en/MultiUN.ar-en.clean.ar.wpl
@@ -95,7 +99,7 @@ Multilingual NMT based on Google's MNMT [1] and using Nematus software [2]. Some
         1845286    49522218 es-en/commoncrawl.es-en.es.wpl
        26562142   795808062 total
 
-#### Additionaly, for Engine 2
+### Additionaly, for Engine 2
 
     $ wc -lw WP* MultiUN.ar-en.clean.ar.* 
         3.745.867    41.295.224 WP.ar.b
@@ -165,11 +169,11 @@ Multilingual NMT based on Google's MNMT [1] and using Nematus software [2]. Some
        1500   28789 GWwbn.dev.b
        1500   47961 GWwbn.dev.l
 
-### Questions
+## Questions
 
 * We are using BPE. What happens with the segmentation on BabelNet Ids?
 
-### References
+## References
 
 *[1]* Johnson, M., Schuster, M., Le, Q. V., Krikun, M., Wu, Y., Chen, Z., Thorat, N., Viégas, F., Wattenberg, M., Corrado, G., Hughes, M., and Dean, J. (2016). Google’s Multilingual Neural Machine Translation  System: Enabling Zero-Shot Translation. ArXiv e-print CoRR/abs/1611.04558
 
