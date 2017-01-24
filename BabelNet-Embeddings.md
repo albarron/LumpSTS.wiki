@@ -25,23 +25,29 @@ At this moment a special treatment introduces too much noise.
 
 **Arabic**
 
-    $ wc -l *.ar.wpl
+    $ wc -l *.ar.wplb
 
-        90.542 ar-en/IWSLT11.TALK.train.ar-en.ar.wpl
-        90.544 ar-en/IWSLT11.TALK.train.ar-en.ar.wplb
-     9.668.007 ar-en/MultiUN.ar-en.clean.ar.wplb
-     9.974.092 ar-es/MultiUN.ar-es.clean.ar.wplb
-        83.187 ar-en/newsCommentary11.ar-en.ar.wpl
-        83.187 ar-en/newsCommentary11.ar-en.ar.wplb
-        78.074 ar-es/newsCommentary11.ar-es.ar.wpl
-        78.074 ar-es/newsCommentary11.ar-es.ar.wplb
+         90.544 ar-en/IWSLT11.TALK.train.ar-en.ar.wplb
+      9.668.007 ar-en/MultiUN.ar-en.clean.ar.wplb
+      9.974.092 ar-es/MultiUN.ar-es.clean.ar.wplb
+         83.187 ar-en/newsCommentary11.ar-en.ar.wplb
+         78.074 ar-es/newsCommentary11.ar-es.ar.wplb
 
-    26.281.163 ar/gigawordRaw.txt.wpl
-    26.281.573 ar/gigawordRaw.txt.wplb
+    *26.281.163 ar/gigawordRaw.txt.wpl
+     26.281.573 ar/gigawordRaw.txt.wplb
 
-     3.745.867 ar/WP.ar.wpl
-     3.745.867 ar/WP.ar.wplb
+      3.745.867 ar/WP.ar.wplb
 
+**Spanish**
+
+    $ wc -l *.ar.wplb
+
+      11.196.913 es-en/undoc.2000.es-en.es.wplb
+       1.845.286 es-en/commoncrawl.es-en.es.wplb
+         238.872 es-en/newsCommentary11.en-es.es.wplb
+
+      20.085.257 es/WP.es.wplb
+      TODO: add gigaword
 
 ## ID extraction
 
