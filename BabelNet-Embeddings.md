@@ -21,6 +21,10 @@ At this moment a special treatment introduces too much noise.
        49.921.344    937.280.851 corpusAll.ar.b
        49.921.344  1.692.182.466 corpusAll.ar.w
 
+    $ wc -lw corpusAll.es.*
+       33.366.328    387.911.388 corpusAll.es.b
+       33.366.328    887.784.309 corpusAll.es.w
+
 ### Subcorpora 
 
 **Arabic**
