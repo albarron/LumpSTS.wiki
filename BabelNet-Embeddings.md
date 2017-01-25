@@ -17,6 +17,10 @@ At this moment a special treatment introduces too much noise.
 
 ## Corpora Statistics
 
+    $ wc -lw corpusAll.all.*
+
+      131.618.743  1.888.675.236 corpusAll.all.b
+
     $ wc -lw corpusAll.ar.*
        49.921.344    937.280.851 corpusAll.ar.b
        49.921.344  1.692.182.466 corpusAll.ar.w
@@ -24,6 +28,11 @@ At this moment a special treatment introduces too much noise.
     $ wc -lw corpusAll.es.*
        33.366.328    387.911.388 corpusAll.es.b
        33.366.328    887.784.309 corpusAll.es.w
+
+    $ wc -lw corpusAll.en.*
+       48.331.071    563.373.359 corpusAll.en.b
+       48.331.071  1.130.866.613 corpusAll.en.w
+
 
 ### Subcorpora 
 
@@ -51,6 +60,21 @@ At this moment a special treatment introduces too much noise.
          238.872 es-en/newsCommentary11.en-es.es.wplb
 
       20.085.257 es/WP.es.wplb
+
+      TODO: add gigaword
+
+
+**English**
+
+    $ wc -l *.en.wplb
+
+      11.196.913 es-en/undoc.2000.es-en.en.wplb 
+       1.845.286 es-en/commoncrawl.es-en.en.wplb
+         238.872 es-en/newsCommentary11.en-es.en.wplb
+
+      35.050.000 en/WPpart1.en.wplb
+
+      TODO: add WPpart2
       TODO: add gigaword
 
 ## ID extraction
@@ -60,6 +84,8 @@ For a given lemma with a given PoS, we select the BabelNet ID as the first ID ac
 "(1) puts WordNet synsets first; (2) sorts WordNet synsets based on the sense number of a specific input word; (3) sorts Wikipedia synsets lexicographically based on their main sense"
 
 ## Word Embeddings
+
+In parenthesis I show the sizes of the embeddings used in a previous project to see if the corpus we use is big enough
 
 #### All
 
@@ -77,8 +103,25 @@ Tokens
 
 #### English
 
+(Vocab size: 2.109.305)
+(Words in train file: 2.503.857.404)
+
 #### Spanish
 
+BabelNet IDs
+
+    Vocab size: 216.244
+    Words in train file: 421.019.836
+
+Tokens
+
+    Vocab size: 913.802 (931.957)
+    Words in train file: 916.523.201 (975.069.889)
+
+
+## Comments/Questions
+
+* We use parallel/comparable corpora whenever is possible. For instance, we have UN corpus in Ar, En and Es used for the embeddings. Should be use different corpora instead?
 
 
 ## Detected problems in current experiments:
