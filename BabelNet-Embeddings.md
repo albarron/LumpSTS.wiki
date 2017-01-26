@@ -18,7 +18,6 @@ At this moment a special treatment introduces too much noise.
 ## Corpora Statistics
 
     $ wc -lw corpusAll.all.*
-
       131.618.743  1.888.675.236 corpusAll.all.b
 
     $ wc -lw corpusAll.ar.*
@@ -89,6 +88,11 @@ In parenthesis I show the sizes of the embeddings used in a previous project to 
 
 #### All
 
+BabelNet IDs
+
+    Vocab size: 550.406
+    Words in train file: 2.019.574.766
+
 #### Arabic
 
 BabelNet IDs
@@ -103,8 +107,15 @@ Tokens
 
 #### English
 
-(Vocab size: 2.109.305)
-(Words in train file: 2.503.857.404)
+BabelNet IDs
+
+    Vocab size: 410.978
+    Words in train file: 611.048.926
+
+Tokens
+
+    Vocab size: 1.144.232 (2.109.305)
+    Words in train file: 1.174.279.137 (2.503.857.404)
 
 #### Spanish
 
