@@ -2,8 +2,8 @@
 
 ### General Features   L1-L2.0.1-[NAME]
 
-* Number of source tokens (TODO)
-* Number of target tokens (TODO)
+* Number of source tokens
+* Number of target tokens
 * Source language (TODO)
 * Target language (TODO)
 * Source quality (original/MT) -- NO if we join features from real sentences and translations (possibly best performace)
