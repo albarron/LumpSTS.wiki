@@ -2,10 +2,11 @@
 
 ### General Features   L1-L2.0.1-[NAME]
 
+* Binary source language identifiers ar/en/es/tr? (TODO)
+* Binary target language identifiers ar/en/es/tr? (TODO)
 * Number of source tokens
 * Number of target tokens
-* Source language (TODO)
-* Target language (TODO)
+* length factor
 * Source quality (original/MT) -- NO if we join features from real sentences and translations (possibly best performace)
 * Target quality (original/MT) -- NO if we join features from real sentences and translations (possibly best performace)
 
@@ -16,11 +17,10 @@
 * char 4-grams
 * char 5-grams
 * cognates
-* length factor
 
 ### ESA/CL-ESA Related    L1-L2.0.3-[NAME]
 
-* cl-esa/esa
+* CL-ESA/ESA
 
 ### NMT Related    L1-L2.0.4-[NAME]
 
