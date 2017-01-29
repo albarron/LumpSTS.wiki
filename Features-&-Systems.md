@@ -2,8 +2,7 @@
 
 ### General Features   L1-L2.0.1-[NAME]
 
-* Binary source language identifiers ar/en/es/tr?. We neglect tr. 6 binary features in the order mentioned here; 3 for source, 3 for target (e.g., 0,1,0,1,0,0 means an en-ar pair)
-* Binary target language identifiers ar/en/es/tr?
+* Binary source/target language identifiers ar/en/es/tr?. We neglect tr. 6 binary features in the order mentioned here; 3 for source, 3 for target (e.g., 0,1,0,1,0,0 means an en-ar pair)
 * Number of source tokens
 * Number of target tokens
 * length factor
