@@ -6,6 +6,8 @@ We select words with the following **PoS**:
 - Adverbs
 - Verbs
 
+(see TODO in Comments)
+
 **Negations**.
 We explicitly mark negation particles with a tag NEG.
 - Arabic: MadaMira 2.1 PoS tag _part_neg_
@@ -134,6 +136,7 @@ Tokens
 
 * We use parallel/comparable corpora whenever is possible. For instance, we have UN corpus in Ar, En and Es used for the embeddings. Should be use different corpora instead?
 
+* We should probably use _Pointwise mutual information_ to detect multiwords expressions before looking for the ID
 
 ## Detected problems in current experiments:
 
