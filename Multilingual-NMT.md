@@ -11,11 +11,11 @@ Multilingual NMT based on Google's MNMT [1] and using Nematus software [2]. Some
 
 | System | Factor | Embeddings | Hidden units | Minibatch | VocE1  | VocE2  | BPE (+) |
 | ------ | ------ | ---------- | ------------ |   ------  | -----  | -----  | ------  |
-| W1     | word   | 512        | 1024         |       80  |  60K   |  70K   |  2K     |
-| W2*    | word   | 512        | 1024         |      200  |  60K   |  70K   | 2K     |
+| W1*    | word   | 512        | 1024         |       80  |  60K   |  70K   |  2K     |
+| W2     | word   | 512        | 1024         |      200  |  60K   |  70K   | 2K     |
 | L      | lemma  | 512        | 1024         |       80  |  60K   |  70K   | 2K     |
 
-!* This size of minibatch cannot run in the GPU now
+!* Not used
 
 * Learning rate 0.0001
 * Adadelta optimisation
