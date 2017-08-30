@@ -6,7 +6,19 @@
       23,704,087      742,649,979  7,507,553,324 corpus.ar.l
       23,799,447      745,227,439  6,728,903,210 corpus.ar.w
 
+    Starting training using file corpus.ar.w
+    Vocab size: 607828
+    Words in train file: 766698109
+
+    Starting training using file corpus.ar.l
+    Vocab size: 310643
+    Words in train file: 764905074
+
 ##### English
+
+    $ wc corpus.en.?
+      30,300,325      942,793,615  8,386,852,915 corpus.en.l
+      36,787,557    1,141,978,487  8,864,022,283 corpus.en.w
 
 ##### Spanish
 
@@ -22,7 +34,16 @@
     $ wc GW_WP_NMT.ar.w
       53,826,477  1,935,891,267 25,311,965,922 GW_WP_NMT.ar.w
 
+    Starting training using file GW_WP_NMT.ar.w
+    Vocab size: 1630301
+    Words in train file: 1982391206
+
+
 ##### English
+
+    $ wc GW_WP_NMT.en.w
+      247,019,721  7,748,338,706 44,687,341,758 GW_WP_NMT.en.w
+
 
 ##### Spanish
 
